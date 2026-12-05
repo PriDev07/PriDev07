@@ -118,12 +118,9 @@ flowchart LR
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=PriDev07&show_icons=true&count_private=true&include_all_commits=true&custom_title=PLAYER%20STATS&bg_color=0d0221&title_color=ff2bd6&text_color=c9c2ff&icon_color=00f0ff&border_color=ff2bd6&ring_color=ffe600" alt="GitHub stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs?username=PriDev07&layout=compact&langs_count=8&custom_title=MOST%20USED%20WEAPONS&bg_color=0d0221&title_color=ff2bd6&text_color=c9c2ff&border_color=ff2bd6" alt="Top languages" />
+<img width="100%" src="./assets/scoreboard.svg" alt="High scores: live GitHub stats, top languages and XP gained over the last 30 days" />
 
 <img height="190" src="https://streak-stats.demolab.com?user=PriDev07&background=0D0221&border=FF2BD6&stroke=3B1E5A&ring=FF2BD6&fire=FFE600&currStreakNum=FFE600&currStreakLabel=00F0FF&sideNums=FFFFFF&sideLabels=00F0FF&dates=9A8FC0" alt="Combo streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PriDev07&bg_color=0d0221&color=00f0ff&line=ff2bd6&point=ffe600&area=true&area_color=ff2bd6&hide_border=true&custom_title=XP%20GAINED%20PER%20DAY" alt="XP gained per day" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PriDev07/PriDev07/output/grind-eater-dark.svg" />
